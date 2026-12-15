@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "ac98913f92411fba5a2fee8e0dfe04ac25fe05f53db763e7c7af2a4a2fa4519a",
-      "source": {
-        "revision": "425836f7631eedb8882a8dae69120262ea1ea5cc",
-        "path": "README.md",
-        "sha256": "da9b79f4aa213b6512d60c6cb1868656a5b5c8c77e859a28f0ca454fa06b4f1a",
-        "authors": [
-          "Paul Erdős"
-        ],
-        "locator": "Printed p. 177, numbered item 9, last question after equation (15). The definition of the two-color Ramsey number starts on printed p. 176.",
-        "prior_credit": "Paul Erdős explicitly restated this question in 1995. He credited the definition to the earlier paper with R. J. Faudree, C. C. Rousseau, and R. H. Schelp. The original question page in the 1993 paper remains to be checked."
-      },
       "reading": {
         "en": {
           "statement": "Let $K_{3,3}$ be the complete bipartite graph with three vertices in each part. Does there exist a constant $C>0$ such that\n$$R(K_{3,3},H)\\le C m$$\nfor every finite simple graph $H$ with $m$ edges and no isolated vertices?",
@@ -35,7 +23,43 @@
           "title": "两侧各有三个顶点的完全二部图是否具有按边数计的拉姆齐线性上界？",
           "value": "形式化要求同一常数控制对所有有限无孤立顶点图的非对称拉姆齐数，并用双色边染色明确证明必须保证出现的副本和反例必须同时避开的副本。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "H 为空时 m=N=0，空嵌入满足蓝色分支。若 H 非空且无孤点，则 n≥2、m≥1。原刊严格界与稿件的非严格界在 m≥1 时通过放宽常数等价。",
+        "correspondence": {
+          "conclusion": "在 N = C·|E(H)| 的每种染色中，存在红色 K₃,₃ 或蓝色 H。红色分支用单射和九条跨部边定义副本，蓝色分支用 H 在红图补图中的包含关系。",
+          "correspondence": "拉姆齐性质随主机阶数单调，在 K_N 上成立等价于 R(K₃,₃,H) ≤ N。实数常数可向上取整为正自然数。对于 m≥1，原刊严格上界蕴含非严格上界，反向把常数增加 1 即可。空图在 K₀ 上已有蓝色副本。",
+          "definitions": "m 是蓝方目标图 H 的边数。主机是 K_N 的二色边染色，任一红简单图及其补图分别给出红边和蓝边。原文颜色 I 对应红色，颜色 II 对应蓝色。两色副本均按普通子图理解。",
+          "hypotheses": "先取一个正自然数 C，再对每个顶点数 n 及每个 Fin n 上的简单图 H 量化。每个顶点都须有邻点。任意有限简单图可经顶点重新编号纳入该量化。",
+          "reviewer": "site-review-o9n2caK59-wyikpofo8o-At2YnzEWAL2EkXXxVeYoCE",
+          "scope": "AF01 只涵盖 E567 的 K₃,₃ 子问。Q₃ 与 H₅ 由 E567 后续条目继续处理。",
+          "source_statement": "Paul Erdős 1995 年论文印刷第 176–177 页第 9 问。第 176 页定义二色拉姆齐数，第 177 页以式（15）定义 Ramsey size linear，随后问 “Is K(3, 3) Ramsey size linear?”"
+        },
+        "dependencies": "冻结 Lean 第 1 行只导入 Mathlib，由该库提供 SimpleGraph、邻接、补图、有限边集基数和 IsContained。固定 FormalConjectures 的声明用于对照原题身份与范围。",
+        "domains": "H 是任意有限无孤点简单图，允许不连通。Fin n 表示重标号后的顶点集，Fin 3 ⊕ Fin 3 表示红方目标的两个三元部，Fin N 表示完全图主机的顶点集。",
+        "evidence": {
+          "audit_sha256": "1f196d66f5891208ae98b6f752245e7627da2cf3982e6bb81a82d41c29ca5d22",
+          "owner_pull_request": 1,
+          "proposal_sha256": "3155841521b21a1878d793a0bec973b7010da7e0255aec2d51076fe1130da852"
+        },
+        "nonvacuity": "H=K₂ 满足假设且 m=1。全红 K_N 在 N<6 时没有红色 K₃,₃ 也没有蓝边，显示目标对常数有实际约束。",
+        "preparer": "site-publication-425836f7631eedb8882a8dae69120262ea1ea5cc",
+        "reviewer": "site-review-o9n2caK59-wyikpofo8o-At2YnzEWAL2EkXXxVeYoCE",
+        "source_sha256": "da9b79f4aa213b6512d60c6cb1868656a5b5c8c77e859a28f0ca454fa06b4f1a",
+        "target_digest": "ac98913f92411fba5a2fee8e0dfe04ac25fe05f53db763e7c7af2a4a2fa4519a"
+      },
+      "source": {
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Printed p. 177, numbered item 9, last question after equation (15). The definition of the two-color Ramsey number starts on printed p. 176.",
+        "path": "README.md",
+        "prior_credit": "Paul Erdős explicitly restated this question in 1995. He credited the definition to the earlier paper with R. J. Faudree, C. C. Rousseau, and R. H. Schelp. The original question page in the 1993 paper remains to be checked.",
+        "revision": "425836f7631eedb8882a8dae69120262ea1ea5cc",
+        "sha256": "da9b79f4aa213b6512d60c6cb1868656a5b5c8c77e859a28f0ca454fa06b4f1a"
+      },
+      "state": "ready",
+      "target_digest": "ac98913f92411fba5a2fee8e0dfe04ac25fe05f53db763e7c7af2a4a2fa4519a"
     }
   }
 }
