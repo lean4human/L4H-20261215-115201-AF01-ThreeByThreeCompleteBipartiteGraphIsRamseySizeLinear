@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261215-115201-AF01-ThreeByThreeCompleteBipartiteGraphIsRamseySizeLinear",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "ac98913f92411fba5a2fee8e0dfe04ac25fe05f53db763e7c7af2a4a2fa4519a",
+      "source": {
+        "revision": "c66cebc660098f25d7b14fe55d1d1e72f88712f0",
+        "path": "README.md",
+        "sha256": "3d47e1be82a78f0d926f271b8d5125c12b5ed693663e5c9b6a51364fe941e20e",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Printed p. 177, numbered item 9, last question after equation (15). The definition of the two-color Ramsey number starts on printed p. 176.",
+        "prior_credit": "Paul Erdős explicitly restated this question in 1995. He credited the definition to the earlier paper with R. J. Faudree, C. C. Rousseau, and R. H. Schelp. The original question page in the 1993 paper remains to be checked."
+      },
+      "reading": {
+        "en": {
+          "statement": "Let $K_{3,3}$ be the complete bipartite graph with three vertices in each part. Does there exist a constant $C>0$ such that\n$$R(K_{3,3},H)\\le C m$$\nfor every finite simple graph $H$ with $m$ edges and no isolated vertices?",
+          "title": "Does the complete bipartite graph with three vertices on each side have a linear Ramsey bound in the edge count?",
+          "value": "The statement asks for a single constant that gives a linear bound in the edge count of the second graph. Its coloring formulation specifies the copies that a proof must force or that counterexamples must avoid."
+        },
+        "zh": {
+          "statement": "设 $K_{3,3}$ 是两侧各有三个顶点的完全二部图。是否存在常数 $C>0$，使下列不等式对每个恰有 $m$ 条边且没有孤立顶点的有限简单图 $H$ 都成立？\n$$R(K_{3,3},H)\\le C m$$",
+          "title": "两侧各有三个顶点的完全二部图是否具有按边数计的拉姆齐线性上界？",
+          "value": "形式化要求同一常数控制对所有有限无孤立顶点图的非对称拉姆齐数，并用双色边染色明确证明必须保证出现的副本和反例必须同时避开的副本。"
+        }
+      }
+    }
+  }
 }
