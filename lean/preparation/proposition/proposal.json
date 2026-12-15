@@ -1,0 +1,141 @@
+{
+  "clauses": [
+    {
+      "excerpt": "Let $K_{3,3}$ be the complete bipartite graph with three vertices in each part.",
+      "id": "bipartite-target-en",
+      "lean_fragment": "        (∃ f : (Fin 3 ⊕ Fin 3) ↪ Fin N,\n          ∀ i j : Fin 3, red.Adj (f (Sum.inl i)) (f (Sum.inr j))) ∨",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "设 $K_{3,3}$ 是两侧各有三个顶点的完全二部图。",
+      "id": "bipartite-target-zh",
+      "lean_fragment": "        (∃ f : (Fin 3 ⊕ Fin 3) ↪ Fin N,\n          ∀ i j : Fin 3, red.Adj (f (Sum.inl i)) (f (Sum.inr j))) ∨",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "Does there exist a constant $C>0$ such that\n$$R(K_{3,3},H)\\le C m$$\nfor every finite simple graph $H$ with $m$ edges and no isolated vertices?",
+      "id": "linear-bound-en",
+      "lean_fragment": "  ∃ C : ℕ, 0 < C ∧\n    ∀ (n : ℕ) (H : SimpleGraph (Fin n)),\n      (∀ v, ∃ w, H.Adj v w) →\n      let N := C * H.edgeSet.ncard\n      ∀ red : SimpleGraph (Fin N),\n        (∃ f : (Fin 3 ⊕ Fin 3) ↪ Fin N,\n          ∀ i j : Fin 3, red.Adj (f (Sum.inl i)) (f (Sum.inr j))) ∨\n        SimpleGraph.IsContained H redᶜ",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "是否存在常数 $C>0$，使下列不等式对每个恰有 $m$ 条边且没有孤立顶点的有限简单图 $H$ 都成立？\n$$R(K_{3,3},H)\\le C m$$",
+      "id": "linear-bound-zh",
+      "lean_fragment": "  ∃ C : ℕ, 0 < C ∧\n    ∀ (n : ℕ) (H : SimpleGraph (Fin n)),\n      (∀ v, ∃ w, H.Adj v w) →\n      let N := C * H.edgeSet.ncard\n      ∀ red : SimpleGraph (Fin N),\n        (∃ f : (Fin 3 ⊕ Fin 3) ↪ Fin N,\n          ∀ i j : Fin 3, red.Adj (f (Sum.inl i)) (f (Sum.inr j))) ∨\n        SimpleGraph.IsContained H redᶜ",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "for every finite simple graph $H$ with $m$ edges and no isolated vertices?",
+      "id": "graphs-en",
+      "lean_fragment": "    ∀ (n : ℕ) (H : SimpleGraph (Fin n)),\n      (∀ v, ∃ w, H.Adj v w) →\n      let N := C * H.edgeSet.ncard",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "每个恰有 $m$ 条边且没有孤立顶点的有限简单图 $H$",
+      "id": "graphs-zh",
+      "lean_fragment": "    ∀ (n : ℕ) (H : SimpleGraph (Fin n)),\n      (∀ v, ∃ w, H.Adj v w) →\n      let N := C * H.edgeSet.ncard",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "Here $m=|E(H)|$.",
+      "id": "edge-count-en",
+      "lean_fragment": "let N := C * H.edgeSet.ncard",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "这里 $m=|E(H)|$。",
+      "id": "edge-count-zh",
+      "lean_fragment": "let N := C * H.edgeSet.ncard",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "The Ramsey number $R(G,H)$ is the least $N$ such that every red-blue coloring of the edges of $K_N$ contains a red copy of $G$ or a blue copy of $H$.",
+      "id": "coloring-en",
+      "lean_fragment": "      ∀ red : SimpleGraph (Fin N),\n        (∃ f : (Fin 3 ⊕ Fin 3) ↪ Fin N,\n          ∀ i j : Fin 3, red.Adj (f (Sum.inl i)) (f (Sum.inr j))) ∨\n        SimpleGraph.IsContained H redᶜ",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "拉姆齐数 $R(G,H)$ 是最小的 $N$，使完全图 $K_N$ 的任意红蓝边染色都含有红色的 $G$ 副本或蓝色的 $H$ 副本。",
+      "id": "coloring-zh",
+      "lean_fragment": "      ∀ red : SimpleGraph (Fin N),\n        (∃ f : (Fin 3 ⊕ Fin 3) ↪ Fin N,\n          ∀ i j : Fin 3, red.Adj (f (Sum.inl i)) (f (Sum.inr j))) ∨\n        SimpleGraph.IsContained H redᶜ",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "The copies are ordinary subgraphs.",
+      "id": "ordinary-copies-en",
+      "lean_fragment": "        (∃ f : (Fin 3 ⊕ Fin 3) ↪ Fin N,\n          ∀ i j : Fin 3, red.Adj (f (Sum.inl i)) (f (Sum.inr j))) ∨\n        SimpleGraph.IsContained H redᶜ",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "副本按普通子图理解。",
+      "id": "ordinary-copies-zh",
+      "lean_fragment": "        (∃ f : (Fin 3 ⊕ Fin 3) ↪ Fin N,\n          ∀ i j : Fin 3, red.Adj (f (Sum.inl i)) (f (Sum.inr j))) ∨\n        SimpleGraph.IsContained H redᶜ",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-425836f7631eedb8882a8dae69120262ea1ea5cc",
+  "reading": {
+    "en": {
+      "contribution": "The Lean statement expresses the uniform bound as a guarantee for every red-blue edge coloring of a complete graph with the stated number of vertices. A proof or a disproof of that proposition answers the question.",
+      "credit": "Paul Erdős explicitly asked this question in his 1995 article, item 9, printed page 177. He attributes the definition to his joint work with R. J. Faudree, C. C. Rousseau, and R. H. Schelp. The exact location of this question in the cited 1993 article awaits verification.",
+      "motivation": "For a fixed graph with three vertices in each part of a complete bipartite graph, the question asks whether the number of edges of the other graph controls the Ramsey number by one linear bound.",
+      "statement": "Let $K_{3,3}$ be the complete bipartite graph with three vertices in each part. Does there exist a constant $C>0$ such that\n$$R(K_{3,3},H)\\le C m$$\nfor every finite simple graph $H$ with $m$ edges and no isolated vertices?",
+      "title": "Does the complete bipartite graph with three vertices on each side have a linear Ramsey bound in the edge count?"
+    },
+    "zh": {
+      "contribution": "Lean 将统一上界写成对指定阶数的完全图全部红蓝边染色的保证。证明该命题或其否定即可分别给出原问的肯定或否定答案。",
+      "credit": "Paul Erdős 在 1995 年发表的文章印刷第 177 页第 9 问中明确提出这道子问，并将拉姆齐线性概念归于他与 R. J. Faudree、C. C. Rousseau 和 R. H. Schelp 的合著。1993 年论文中这道子问的具体位置仍待核对。",
+      "motivation": "固定两侧各有三个顶点的完全二部图，原问考察另一个图的边数是否足以用同一个线性上界控制拉姆齐数。",
+      "statement": "设 $K_{3,3}$ 是两侧各有三个顶点的完全二部图。是否存在常数 $C>0$，使下列不等式对每个恰有 $m$ 条边且没有孤立顶点的有限简单图 $H$ 都成立？\n$$R(K_{3,3},H)\\le C m$$",
+      "title": "两侧各有三个顶点的完全二部图是否具有按边数计的拉姆齐线性上界？"
+    }
+  },
+  "repository": "lean4human/L4H-20261215-115201-AF01-ThreeByThreeCompleteBipartiteGraphIsRamseySizeLinear",
+  "review_scope": {
+    "boundary_cases": "H 为空时 m=N=0，空嵌入满足蓝色分支。若 H 非空且无孤点，则 n≥2、m≥1。原刊严格界与稿件的非严格界在 m≥1 时通过放宽常数等价。",
+    "correspondence": {
+      "conclusion": "在 N = C·|E(H)| 的每种染色中，存在红色 K₃,₃ 或蓝色 H。红色分支用单射和九条跨部边定义副本，蓝色分支用 H 在红图补图中的包含关系。",
+      "correspondence": "拉姆齐性质随主机阶数单调，在 K_N 上成立等价于 R(K₃,₃,H) ≤ N。实数常数可向上取整为正自然数。对于 m≥1，原刊严格上界蕴含非严格上界，反向把常数增加 1 即可。空图在 K₀ 上已有蓝色副本。",
+      "definitions": "m 是蓝方目标图 H 的边数。主机是 K_N 的二色边染色，任一红简单图及其补图分别给出红边和蓝边。原文颜色 I 对应红色，颜色 II 对应蓝色。两色副本均按普通子图理解。",
+      "hypotheses": "先取一个正自然数 C，再对每个顶点数 n 及每个 Fin n 上的简单图 H 量化。每个顶点都须有邻点。任意有限简单图可经顶点重新编号纳入该量化。",
+      "reviewer": "site-review-o9n2caK59-wyikpofo8o-At2YnzEWAL2EkXXxVeYoCE",
+      "scope": "AF01 只涵盖 E567 的 K₃,₃ 子问。Q₃ 与 H₅ 由 E567 后续条目继续处理。",
+      "source_statement": "Paul Erdős 1995 年论文印刷第 176–177 页第 9 问。第 176 页定义二色拉姆齐数，第 177 页以式（15）定义 Ramsey size linear，随后问 “Is K(3, 3) Ramsey size linear?”"
+    },
+    "dependencies": "冻结 Lean 第 1 行只导入 Mathlib，由该库提供 SimpleGraph、邻接、补图、有限边集基数和 IsContained。固定 FormalConjectures 的声明用于对照原题身份与范围。",
+    "domains": "H 是任意有限无孤点简单图，允许不连通。Fin n 表示重标号后的顶点集，Fin 3 ⊕ Fin 3 表示红方目标的两个三元部，Fin N 表示完全图主机的顶点集。",
+    "nonvacuity": "H=K₂ 满足假设且 m=1。全红 K_N 在 N<6 时没有红色 K₃,₃ 也没有蓝边，显示目标对常数有实际约束。",
+    "preparer": "site-publication-425836f7631eedb8882a8dae69120262ea1ea5cc",
+    "reviewer": "site-review-o9n2caK59-wyikpofo8o-At2YnzEWAL2EkXXxVeYoCE",
+    "source_sha256": "da9b79f4aa213b6512d60c6cb1868656a5b5c8c77e859a28f0ca454fa06b4f1a",
+    "target_digest": "ac98913f92411fba5a2fee8e0dfe04ac25fe05f53db763e7c7af2a4a2fa4519a"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Paul Erdős"
+    ],
+    "locator": "Printed p. 177, numbered item 9, last question after equation (15). The definition of the two-color Ramsey number starts on printed p. 176.",
+    "path": "README.md",
+    "prior_credit": "Paul Erdős explicitly restated this question in 1995. He credited the definition to the earlier paper with R. J. Faudree, C. C. Rousseau, and R. H. Schelp. The original question page in the 1993 paper remains to be checked.",
+    "revision": "425836f7631eedb8882a8dae69120262ea1ea5cc",
+    "sha256": "da9b79f4aa213b6512d60c6cb1868656a5b5c8c77e859a28f0ca454fa06b4f1a"
+  },
+  "source_digest": "da9b79f4aa213b6512d60c6cb1868656a5b5c8c77e859a28f0ca454fa06b4f1a",
+  "sources": {
+    "README.md": {
+      "sha256": "da9b79f4aa213b6512d60c6cb1868656a5b5c8c77e859a28f0ca454fa06b4f1a"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib\n\ndef wishpool_target_prop : Prop :=\n  ∃ C : ℕ, 0 < C ∧\n    ∀ (n : ℕ) (H : SimpleGraph (Fin n)),\n      (∀ v, ∃ w, H.Adj v w) →\n      let N := C * H.edgeSet.ncard\n      ∀ red : SimpleGraph (Fin N),\n        (∃ f : (Fin 3 ⊕ Fin 3) ↪ Fin N,\n          ∀ i j : Fin 3, red.Adj (f (Sum.inl i)) (f (Sum.inr j))) ∨\n        SimpleGraph.IsContained H redᶜ\n",
+    "state": "preparing",
+    "target_digest": "ac98913f92411fba5a2fee8e0dfe04ac25fe05f53db763e7c7af2a4a2fa4519a"
+  },
+  "target_id": "proposition"
+}
